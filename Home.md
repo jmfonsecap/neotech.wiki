@@ -7,3 +7,7 @@
 -Isaac Tadina Giraldo
 ## Descripción
 La aplicación consiste en una venta de compurtadores y partes de computador en linea. La cual cuenta con la opción de armar combos, comprar en descuentos, recibir la factura de pago en pdf al correo y tambien dar puntos redimibles para aquellos que realicen reseñas.
+
+# Entregable
+[Entregable](https://github.com/jmfonsecap/neotech/wiki/Entregable)
+
