@@ -1,5 +1,5 @@
 # Logo
-
+![](https://raw.githubusercontent.com/jmfonsecap/neotech/main/NEOTECH%20LOGO.jpg)
 # Modelo Verbal Definitivo
 
 # Diagrama de clases
