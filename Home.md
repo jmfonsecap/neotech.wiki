@@ -14,3 +14,7 @@ La aplicación consiste en una venta de compurtadores y partes de computador en 
 # Guia de estilo de proramación
 
 [Guia de estilo de programación](https://github.com/jmfonsecap/neotech/wiki/Guia-estilo-de-programación)
+
+# Reglas de programación
+
+[Reglas de programación](https://github.com/jmfonsecap/neotech/wiki/Reglas-de-programación)
