@@ -2,7 +2,7 @@
 ## Integrantes
 -Jose Manuel Fonseca Palacio
 
--Mariana Vasquez Escobar
+-Mariana Vásquez Escobar
 
 -Isaac Tadina Giraldo
 ## Descripción
